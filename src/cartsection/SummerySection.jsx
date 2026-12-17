@@ -32,7 +32,7 @@ function SummerySectiion({cartItem}){
            </div>
            <div className="flex justify-between p-4 font-bold">
             <div>TOTAL PRICE</div>
-            <div>{total}</div>
+            <div>${total}</div>
            </div>
            <div className=" flex justify-center items-center mt-5 p-4">
             <button className="bg-black text-white w-full h-8 cursor-pointer  rounded-3xl">
